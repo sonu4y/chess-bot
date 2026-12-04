@@ -1792,7 +1792,7 @@ textarea{width:min(86vw,440px);height:190px;background:var(--bg);color:var(--tex
 /* short landscape screens: car displays, phones held sideways */
 @media (orientation:landscape) and (max-height:700px){
   body{padding:4px;height:100vh;height:100dvh;overflow:hidden;align-items:center}
-  .wrap{max-width:none;height:100%;flex-wrap:nowrap;gap:8px;align-items:center}
+  .wrap{max-width:none;height:100%;flex-direction:row-reverse;flex-wrap:nowrap;gap:8px;align-items:center}
   h1{display:none}
   .left{flex:none;width:min(calc(100vh - 42px),58vw);width:min(calc(100dvh - 42px),58vw);max-width:none}
   .bar{font-size:11px;margin:0;height:17px;min-height:0;align-items:center;white-space:nowrap;overflow:hidden}
