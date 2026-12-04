@@ -1789,6 +1789,23 @@ button.main{background:var(--accent);color:#fff;font-weight:600}
 #promo button{width:70px;height:70px;padding:4px;background:#8a8178}
 textarea{width:min(86vw,440px);height:190px;background:var(--bg);color:var(--text);border:1px solid #554f48;border-radius:8px;padding:8px}
 #ghost{position:fixed;z-index:20;pointer-events:none}#ghost svg{width:100%;height:100%}
+/* short landscape screens: car displays, phones held sideways */
+@media (orientation:landscape) and (max-height:700px){
+  body{padding:4px;height:100vh;height:100dvh;overflow:hidden;align-items:center}
+  .wrap{max-width:none;height:100%;flex-wrap:nowrap;gap:8px;align-items:center}
+  h1{display:none}
+  .left{flex:none;width:min(calc(100vh - 42px),58vw);width:min(calc(100dvh - 42px),58vw);max-width:none}
+  .bar{font-size:11px;margin:0;height:17px;min-height:0;align-items:center;white-space:nowrap;overflow:hidden}
+  .cp{width:13px;height:13px;margin-right:-5px}
+  .right{flex:1;min-width:0;max-width:360px;height:100%;overflow:auto;padding:8px}
+  #status{font-size:13px;margin-bottom:6px;min-height:0}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:4px;margin-bottom:4px}
+  button,select{font-size:12px;padding:6px 4px;min-height:34px;min-width:0}
+  #say{margin-bottom:4px;min-height:0}
+  #moves{max-height:none;font-size:12px}
+  .co{font-size:8px}
+  .modal .row{display:flex}
+}
 </style>
 </head>
 <body>
